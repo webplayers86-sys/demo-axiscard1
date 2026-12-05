@@ -5,11 +5,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= h($pageTitle ?? 'Axis Bank | Credit Card Services & Enquiries') ?></title>
-    <meta name="description" content="Explore Axis Bank service information, protection-plan enquiries, rewards guidance and application assistance. Independent service website.">
+    <title><?= h($pageTitle ?? 'Aster Card Demo | Credit Card Services & Enquiries') ?></title>
+    <meta name="description" content="Explore Aster Card Demo service information, protection-plan enquiries, rewards guidance and application assistance. Independent service website.">
     <meta name="theme-color" content="#a91f5d">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-    <meta property="og:title" content="Axis Bank | Credit Card Services">
+    <meta property="og:title" content="Aster Card Demo | Credit Card Services">
     <meta property="og:description" content="A convenient place to explore service information and submit an enquiry.">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,27 +22,11 @@
 </head>
 
 <body>
-    <div class="topbar">
-        <div class="container topbar-inner">
-            <div>
-                <span><i class="bi bi-telephone">
-
-                    </i> <?= h(CONTACT_PHONE_DISPLAY) ?></span>
-                <span><i class="bi bi-envelope"></i> <?= h(CONTACT_EMAIL) ?></span>
-                <span class="d-none d-lg-inline"><i class="bi bi-geo-alt"></i> <?= h(CONTACT_ADDRESS) ?></span>
-            </div>
-            <div class="socials">
-                <a href="<?= h(SOCIAL_LINKS['facebook']) ?>" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="<?= h(SOCIAL_LINKS['instagram']) ?>" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                <a href="<?= h(SOCIAL_LINKS['linkedin']) ?>" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                <a href="<?= h(SOCIAL_LINKS['youtube']) ?>" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-            </div>
-        </div>
-    </div>
+    <div class="topbar text-center py-2">DEMO ONLY · Fictional card service · Sample enquiries</div>
     <nav class="navbar navbar-expand-lg sticky-top main-nav">
         <div class="container">
             <a class="navbar-brand" href="index.php">
-                <span><img src="assets/images/logo.webp" width="200" alt="">
+                <span><img src="assets/images/logo.svg" width="200" height="40" alt="Aster Card Demo">
                 </span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -69,7 +53,7 @@
                         <a class="nav-link" href="index.php#contact">Contact</a>
                     </li>
                     <li class="nav-item ms-lg-3">
-                        <a class="btn btn-primary-soft" href="tel:<?= h(CONTACT_PHONE) ?>"><i class="bi bi-telephone"></i> Call Now</a>
+                        <a class="btn btn-primary-soft" href="application.php">Try demo</a>
                     </li>
                 </ul>
             </div>

@@ -3,7 +3,7 @@
     <div class="container">
         <div><i class="bi bi-shield-check"></i>
             <span><b>Secure Enquiry</b>
-                <small>Only relevant contact details</small>
+                <small>Sample topics only</small>
             </span>
         </div>
         <div><i class="bi bi-chat-dots"></i>
@@ -14,7 +14,7 @@
         <div>
             <i class="bi bi-headset"></i>
             <span><b>Customer Support</b>
-                <small>Contact through configured channels</small>
+                <small>Try a sample enquiry</small>
             </span>
         </div>
     </div>
@@ -25,11 +25,11 @@
             <div class="col-lg-4">
                 <a class="navbar-brand footer-brand" href="index.php">
                     <span>
-                        <img src="assets/images/logo.webp" width="200" alt="">
+                        <img src="assets/images/logo.svg" width="200" height="40" alt="Aster Card Demo">
                     </span>
                 </a>
                 <p class="mt-3">A convenient independent platform for service information and customer enquiries.</p>
-                <p class="small disclaimer">Axis Bank is an independent service website and is not affiliated with, endorsed by, or operated by Axis Bank.</p>
+                <p class="small disclaimer">Fictional card service for demonstration.</p>
             </div>
             <div class="col-6 col-lg-2">
                 <h3>Explore</h3>
@@ -46,18 +46,14 @@
             </div>
             <div class="col-lg-4">
                 <h3>Contact</h3>
-                <p><i class="bi bi-telephone me-2"></i><?= h(CONTACT_PHONE_DISPLAY) ?></p>
-                <p><i class="bi bi-envelope me-2"></i><?= h(CONTACT_EMAIL) ?></p>
-                <p><i class="bi bi-geo-alt me-2"></i><?= h(CONTACT_ADDRESS) ?></p>
             </div>
         </div>
         <div class="footer-bottom">
-            <span>Copyright © <?= date('Y') ?> Axis Bank. All rights reserved.</span>
+            <span>Copyright © <?= date('Y') ?> Aster Card Demo. All rights reserved.</span>
             <span>Independent service assistance website</span>
         </div>
     </div>
 </footer>
-<a class="float-call" href="tel:<?= h(CONTACT_PHONE) ?>" aria-label="Call now">
     <i class="bi bi-telephone-fill"></i></a>
 <?php if (preg_match('/^\d{10,15}$/', WHATSAPP_NUMBER)): ?>
     <a class="float-wa" href="https://wa.me/<?= h(WHATSAPP_NUMBER) ?>" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>

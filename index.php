@@ -1,4 +1,4 @@
-<?php $pageTitle = 'Axis Bank | Credit Card Services & Protection Plan Enquiries';
+<?php $pageTitle = 'Aster Card Demo | Credit Card Services & Protection Plan Enquiries';
 require __DIR__ . '/includes/header.php'; ?>
 <section class="hero-section">
     <div class="container">
@@ -7,7 +7,7 @@ require __DIR__ . '/includes/header.php'; ?>
                 <div class="eyebrow">
                     <span class="pulse"></span> INDEPENDENT SERVICE ASSISTANCE
                 </div>
-                <h1>Welcome to <em>Axis Bank</em><br>Credit Card Services</h1>
+                <h1>Welcome to <em>Aster Card Demo</em><br>Credit Card Services</h1>
                 <p class="hero-copy">Explore service information, understand protection-plan options, request assistance and follow up on your enquiry through one convenient digital experience.</p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="application.php">Apply / Send Enquiry <i class="bi bi-arrow-right"></i></a>
@@ -75,7 +75,7 @@ require __DIR__ . '/includes/header.php'; ?>
     <div class="app-icon">
         <i class="bi bi-phone"></i>
     </div>
-    <div><b>Axis Bank Digital Services</b>
+    <div><b>Aster Card Demo Digital Services</b>
         <p>Quick access to service information and enquiry assistance.</p>
     </div>
     <a href="application.php" aria-label="Open application portal">
@@ -98,9 +98,9 @@ require __DIR__ . '/includes/header.php'; ?>
                 </div>
             </div>
             <div class="col-lg-7">
-                <span class="section-tag">ABOUT AXIS BANK</span>
+                <span class="section-tag">ABOUT Aster Card Demo</span>
                 <h2 class="section-title">A simpler way to explore <em>card services</em></h2>
-                <p class="lead-copy">Axis Bank brings service information and enquiry assistance together in a clear, easy-to-use digital experience.</p>
+                <p class="lead-copy">Aster Card Demo brings service information and enquiry assistance together in a clear, easy-to-use digital experience.</p>
                 <p class="muted">Explore general information about card protection, rewards, billing support, application assistance and other service topics. Submit an enquiry and our configured team can get in touch using your preferred contact method.</p>
                 <div class="mini-points">
                     <span><i class="bi bi-check-circle-fill"></i> Convenient digital access</span>
@@ -210,7 +210,7 @@ require __DIR__ . '/includes/header.php'; ?>
 <section class="section-pad" id="features">
     <div class="container">
         <div class="section-heading text-center">
-            <span class="section-tag">WHY USE AXIS BANK</span>
+            <span class="section-tag">WHY USE Aster Card Demo</span>
             <h2 class="section-title">Designed around <em>convenience</em></h2>
         </div>
         <div class="row g-4">
